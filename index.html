@@ -322,6 +322,19 @@ footer{background:#40332D;color:var(--sabbia);padding:90px 0 30px}
 .hero-vid .hero>div:first-child{max-width:620px}
 @media(max-width:760px){.hero-vid{min-height:0;padding-block:110px 64px}.hero-vid::after{background:linear-gradient(180deg,rgba(43,32,27,.8),rgba(43,32,27,.62))}}
 @media(prefers-reduced-motion:reduce){.hero-vid .hero-video{display:none}.hero-vid{background:#2b201b url('/hero-villa-poster.jpg') center/cover}}
+
+/* servizi a card */
+#incluso h2{margin-bottom:36px}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{background:rgba(255,255,255,.62);border:1px solid rgba(63,50,44,.12);border-radius:14px;padding:26px 24px 24px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.svc:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(43,32,27,.45);border-color:var(--oro)}
+.svc .n{display:block;font-family:Fraunces,Georgia,serif;font-size:1.6rem;color:var(--oro);margin-bottom:14px;line-height:1}
+.svc h3{font-size:1.08rem;margin:0 0 8px;line-height:1.3}
+.svc p{margin:0;font-size:.95rem;line-height:1.55;opacity:.8}
+.svc-hl{background:var(--marrone);color:var(--avorio);border-color:var(--marrone)}
+.svc-hl p{opacity:.9}
+@media(max-width:900px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.svc-grid{grid-template-columns:1fr}.svc{padding:22px 20px}}
 </style>
 </head>
 <body>
@@ -415,25 +428,22 @@ footer{background:#40332D;color:var(--sabbia);padding:90px 0 30px}
 
 <section class="band" id="incluso">
   <div class="in">
-    <div>
-      <span class="eyebrow">I nostri servizi</span>
-      <h2>Cosa è incluso con noi?</h2>
-      <ul class="check">
-        <li>Sopralluogo e valutazione di resa</li>
-        <li>Servizio fotografico professionale</li>
-        <li>Testi e schede in più lingue</li>
-        <li>Pubblicazione sui canali di prenotazione</li>
-        <li>Gestione di richieste, check-in e rapporto con gli ospiti</li>
-        <li>Pulizie e biancheria</li>
-        <li>Manutenzione ordinaria: il costo è a carico nostro, per te zero pensieri</li>
-        <li>Adempimenti burocratici e amministrativi</li>
-        <li>Documentazione DAC7 per la tua dichiarazione</li>
-        <li>Coordinamento di tutte le figure coinvolte</li>
-        <li>Report periodici su prenotazioni e ricavi</li>
-      </ul>
-      <p class="note">Lavoriamo a commissione: nessun investimento da parte tua e nessun costo fisso.</p>
+    <span class="eyebrow">I nostri servizi</span>
+    <h2>Cosa è incluso con noi?</h2>
+    <div class="svc-grid">
+      <article class="svc"><span class="n">01</span><h3>Sopralluogo e valutazione di resa</h3><p>Visitiamo l'immobile e stimiamo il potenziale reale.</p></article>
+      <article class="svc"><span class="n">02</span><h3>Servizio fotografico professionale</h3><p>Immagini curate che valorizzano gli spazi.</p></article>
+      <article class="svc"><span class="n">03</span><h3>Testi e schede in più lingue</h3><p>Annunci scritti per gli ospiti di tutto il mondo.</p></article>
+      <article class="svc"><span class="n">04</span><h3>Pubblicazione sui canali</h3><p>Il tuo immobile sui principali canali di prenotazione.</p></article>
+      <article class="svc"><span class="n">05</span><h3>Ospiti e check-in</h3><p>Richieste, check-in e rapporto con gli ospiti: ci pensiamo noi.</p></article>
+      <article class="svc"><span class="n">06</span><h3>Pulizie e biancheria</h3><p>Ogni soggiorno si chiude con la casa in ordine.</p></article>
+      <article class="svc"><span class="n">07</span><h3>Manutenzione ordinaria</h3><p>Il costo è a carico nostro, per te zero pensieri.</p></article>
+      <article class="svc"><span class="n">08</span><h3>Adempimenti burocratici</h3><p>Tutta la parte amministrativa è gestita da noi.</p></article>
+      <article class="svc"><span class="n">09</span><h3>Documentazione DAC7</h3><p>Quello che serve per la tua dichiarazione.</p></article>
+      <article class="svc"><span class="n">10</span><h3>Coordinamento di tutte le figure</h3><p>Un unico referente per fornitori e professionisti.</p></article>
+      <article class="svc"><span class="n">11</span><h3>Report periodici</h3><p>Prenotazioni e ricavi, sempre sotto controllo.</p></article>
+      <article class="svc svc-hl"><span class="n">★</span><h3>Zero costi fissi</h3><p>Lavoriamo a commissione: nessun investimento da parte tua e nessun costo fisso.</p></article>
     </div>
-
   </div>
 </section>
 
